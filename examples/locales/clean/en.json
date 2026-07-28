@@ -1,0 +1,8 @@
+{
+  "menu": {
+    "play": "Start",
+    "settings": "Settings"
+  },
+  "welcome": "Hello, world!",
+  "status": "Ready ✓"
+}

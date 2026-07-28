@@ -1,0 +1,26 @@
+name: Publish repository source
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: github.repository == 'KanadeK/glyphroute'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Publish the prepared source history
+        shell: bash
+        run: |
+          set -euo pipefail
+          git bundle verify "$GITHUB_WORKSPACE/glyphroute-base.bundle"
+          git fetch "$GITHUB_WORKSPACE/glyphroute-base.bundle" \
+            refs/heads/publish-base:refs/remotes/bundle/main
+          git cat-file -e refs/remotes/bundle/main:README.md
+          git cat-file -e refs/remotes/bundle/main:.github/workflows/bootstrap.yml
+          git push --force origin refs/remotes/bundle/main:refs/heads/main

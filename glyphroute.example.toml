@@ -1,0 +1,23 @@
+version = 1
+
+[scan]
+# Files, directories, and ** recursive globs are accepted.
+sources = ["locales/**/*.json", "content/**/*.md"]
+exclude = ["**/fixtures/**"]
+normalization = "NFC"
+include_keys = false
+ignore = []
+max_file_size = 5242880
+
+[policy]
+fail_on = "missing-or-blank"
+max_fallback_percent = 35
+
+# Order is the real fallback order. Collection faces use path = "font.ttc", face = 1.
+[[fonts]]
+path = "fonts/Primary.ttf"
+label = "Primary"
+
+[[fonts]]
+path = "fonts/Fallback-CJK.otf"
+label = "CJK fallback"

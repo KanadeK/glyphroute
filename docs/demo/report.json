@@ -1,0 +1,1201 @@
+{
+  "schemaVersion": "1.0",
+  "tool": {
+    "name": "GlyphRoute",
+    "version": "0.1.0"
+  },
+  "generatedAt": "2026-07-28T00:00:00+00:00",
+  "summary": {
+    "passed": false,
+    "sourceFiles": 3,
+    "fonts": 3,
+    "uniqueCharacters": 41,
+    "occurrences": 63,
+    "primaryUnique": 20,
+    "fallbackUnique": 19,
+    "fallbackOccurrences": 20,
+    "fallbackPercent": 31.746,
+    "missingUnique": 1,
+    "missingOccurrences": 1,
+    "blankUnique": 1,
+    "blankOccurrences": 1,
+    "ignoredUnique": 0
+  },
+  "policy": {
+    "failOn": "missing-or-blank",
+    "maxFallbackPercent": 65.0
+  },
+  "scan": {
+    "normalization": "NFC",
+    "includeKeys": false,
+    "sources": [
+      "locales/clean/en.json",
+      "locales/clean/zh-CN.json",
+      "locales/risk/broken.json"
+    ]
+  },
+  "fonts": [
+    {
+      "id": "font-1",
+      "label": "Primary Latin",
+      "path": "fonts/RouteSans.ttf",
+      "faceIndex": 0,
+      "family": "Route Sans Demo",
+      "style": "Regular",
+      "postscriptName": "RouteSansDemo",
+      "version": "Version 1.000",
+      "license": "MIT License; generated solely for the GlyphRoute demo.",
+      "licenseUrl": "https://github.com/KanadeK/glyphroute/blob/main/LICENSE",
+      "sha256": "81c76f18ef737f4cd1029ad2c9689d7ee9edf40f3bf9d6b46afc229853d144f1",
+      "fileSize": 6428,
+      "glyphCount": 96,
+      "codepointCount": 95,
+      "axes": [],
+      "assignedUnique": 20,
+      "assignedOccurrences": 41
+    },
+    {
+      "id": "font-2",
+      "label": "CJK fallback",
+      "path": "fonts/RouteCJK.ttf",
+      "faceIndex": 0,
+      "family": "Route CJK Demo",
+      "style": "Regular",
+      "postscriptName": "RouteCJKDemo",
+      "version": "Version 1.000",
+      "license": "MIT License; generated solely for the GlyphRoute demo.",
+      "licenseUrl": "https://github.com/KanadeK/glyphroute/blob/main/LICENSE",
+      "sha256": "85f7e2f2aa04ae516235b96f60750331c1b19931b406e64ae23c5a791330340a",
+      "fileSize": 2428,
+      "glyphCount": 19,
+      "codepointCount": 18,
+      "axes": [],
+      "assignedUnique": 18,
+      "assignedOccurrences": 18
+    },
+    {
+      "id": "font-3",
+      "label": "Symbol fallback",
+      "path": "fonts/RouteSymbols.ttf",
+      "faceIndex": 0,
+      "family": "Route Symbols Demo",
+      "style": "Regular",
+      "postscriptName": "RouteSymbolsDemo",
+      "version": "Version 1.000",
+      "license": "MIT License; generated solely for the GlyphRoute demo.",
+      "licenseUrl": "https://github.com/KanadeK/glyphroute/blob/main/LICENSE",
+      "sha256": "db89a770368ebe7d1acdb3d231506379ed1f3339c10262fdcb9773a6d9a610b3",
+      "fileSize": 1500,
+      "glyphCount": 4,
+      "codepointCount": 3,
+      "axes": [],
+      "assignedUnique": 2,
+      "assignedOccurrences": 3
+    }
+  ],
+  "scripts": [
+    {
+      "name": "Latin",
+      "occurrences": 34
+    },
+    {
+      "name": "Han",
+      "occurrences": 16
+    },
+    {
+      "name": "Separators",
+      "occurrences": 5
+    },
+    {
+      "name": "Emoji & symbols",
+      "occurrences": 4
+    },
+    {
+      "name": "Punctuation",
+      "occurrences": 4
+    }
+  ],
+  "characters": [
+    {
+      "character": " ",
+      "display": "␠",
+      "codepoint": "U+0020",
+      "value": 32,
+      "name": "SPACE",
+      "category": "Zs",
+      "script": "Separators",
+      "occurrences": 5,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni0020",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 6,
+          "column": 21,
+          "location": "$.welcome"
+        },
+        {
+          "path": "locales/clean/en.json",
+          "line": 7,
+          "column": 19,
+          "location": "$.status"
+        },
+        {
+          "path": "locales/clean/zh-CN.json",
+          "line": 7,
+          "column": 18,
+          "location": "$.status"
+        },
+        {
+          "path": "locales/risk/broken.json",
+          "line": 2,
+          "column": 23,
+          "location": "$.achievement"
+        },
+        {
+          "path": "locales/risk/broken.json",
+          "line": 3,
+          "column": 21,
+          "location": "$.warning"
+        }
+      ]
+    },
+    {
+      "character": "!",
+      "display": "!",
+      "codepoint": "U+0021",
+      "value": 33,
+      "name": "EXCLAMATION MARK",
+      "category": "Po",
+      "script": "Punctuation",
+      "occurrences": 1,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni0021",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 6,
+          "column": 27,
+          "location": "$.welcome"
+        }
+      ]
+    },
+    {
+      "character": ",",
+      "display": ",",
+      "codepoint": "U+002C",
+      "value": 44,
+      "name": "COMMA",
+      "category": "Po",
+      "script": "Punctuation",
+      "occurrences": 1,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni002C",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 6,
+          "column": 20,
+          "location": "$.welcome"
+        }
+      ]
+    },
+    {
+      "character": "D",
+      "display": "D",
+      "codepoint": "U+0044",
+      "value": 68,
+      "name": "LATIN CAPITAL LETTER D",
+      "category": "Lu",
+      "script": "Latin",
+      "occurrences": 1,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni0044",
+      "samples": [
+        {
+          "path": "locales/risk/broken.json",
+          "line": 3,
+          "column": 15,
+          "location": "$.warning"
+        }
+      ]
+    },
+    {
+      "character": "H",
+      "display": "H",
+      "codepoint": "U+0048",
+      "value": 72,
+      "name": "LATIN CAPITAL LETTER H",
+      "category": "Lu",
+      "script": "Latin",
+      "occurrences": 1,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni0048",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 6,
+          "column": 15,
+          "location": "$.welcome"
+        }
+      ]
+    },
+    {
+      "character": "R",
+      "display": "R",
+      "codepoint": "U+0052",
+      "value": 82,
+      "name": "LATIN CAPITAL LETTER R",
+      "category": "Lu",
+      "script": "Latin",
+      "occurrences": 1,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni0052",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 7,
+          "column": 14,
+          "location": "$.status"
+        }
+      ]
+    },
+    {
+      "character": "S",
+      "display": "S",
+      "codepoint": "U+0053",
+      "value": 83,
+      "name": "LATIN CAPITAL LETTER S",
+      "category": "Lu",
+      "script": "Latin",
+      "occurrences": 2,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni0053",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 3,
+          "column": 14,
+          "location": "$.menu.play"
+        },
+        {
+          "path": "locales/clean/en.json",
+          "line": 4,
+          "column": 18,
+          "location": "$.menu.settings"
+        }
+      ]
+    },
+    {
+      "character": "a",
+      "display": "a",
+      "codepoint": "U+0061",
+      "value": 97,
+      "name": "LATIN SMALL LETTER A",
+      "category": "Ll",
+      "script": "Latin",
+      "occurrences": 3,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni0061",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 3,
+          "column": 16,
+          "location": "$.menu.play"
+        },
+        {
+          "path": "locales/clean/en.json",
+          "line": 7,
+          "column": 16,
+          "location": "$.status"
+        },
+        {
+          "path": "locales/risk/broken.json",
+          "line": 3,
+          "column": 16,
+          "location": "$.warning"
+        }
+      ]
+    },
+    {
+      "character": "d",
+      "display": "d",
+      "codepoint": "U+0064",
+      "value": 100,
+      "name": "LATIN SMALL LETTER D",
+      "category": "Ll",
+      "script": "Latin",
+      "occurrences": 2,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni0064",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 6,
+          "column": 26,
+          "location": "$.welcome"
+        },
+        {
+          "path": "locales/clean/en.json",
+          "line": 7,
+          "column": 17,
+          "location": "$.status"
+        }
+      ]
+    },
+    {
+      "character": "e",
+      "display": "e",
+      "codepoint": "U+0065",
+      "value": 101,
+      "name": "LATIN SMALL LETTER E",
+      "category": "Ll",
+      "script": "Latin",
+      "occurrences": 4,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni0065",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 4,
+          "column": 19,
+          "location": "$.menu.settings"
+        },
+        {
+          "path": "locales/clean/en.json",
+          "line": 6,
+          "column": 16,
+          "location": "$.welcome"
+        },
+        {
+          "path": "locales/clean/en.json",
+          "line": 7,
+          "column": 15,
+          "location": "$.status"
+        },
+        {
+          "path": "locales/risk/broken.json",
+          "line": 3,
+          "column": 19,
+          "location": "$.warning"
+        }
+      ]
+    },
+    {
+      "character": "g",
+      "display": "g",
+      "codepoint": "U+0067",
+      "value": 103,
+      "name": "LATIN SMALL LETTER G",
+      "category": "Ll",
+      "script": "Latin",
+      "occurrences": 2,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni0067",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 4,
+          "column": 24,
+          "location": "$.menu.settings"
+        },
+        {
+          "path": "locales/risk/broken.json",
+          "line": 3,
+          "column": 18,
+          "location": "$.warning"
+        }
+      ]
+    },
+    {
+      "character": "i",
+      "display": "i",
+      "codepoint": "U+0069",
+      "value": 105,
+      "name": "LATIN SMALL LETTER I",
+      "category": "Ll",
+      "script": "Latin",
+      "occurrences": 1,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni0069",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 4,
+          "column": 22,
+          "location": "$.menu.settings"
+        }
+      ]
+    },
+    {
+      "character": "l",
+      "display": "l",
+      "codepoint": "U+006C",
+      "value": 108,
+      "name": "LATIN SMALL LETTER L",
+      "category": "Ll",
+      "script": "Latin",
+      "occurrences": 3,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni006C",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 6,
+          "column": 17,
+          "location": "$.welcome"
+        },
+        {
+          "path": "locales/clean/en.json",
+          "line": 6,
+          "column": 18,
+          "location": "$.welcome"
+        },
+        {
+          "path": "locales/clean/en.json",
+          "line": 6,
+          "column": 25,
+          "location": "$.welcome"
+        }
+      ]
+    },
+    {
+      "character": "n",
+      "display": "n",
+      "codepoint": "U+006E",
+      "value": 110,
+      "name": "LATIN SMALL LETTER N",
+      "category": "Ll",
+      "script": "Latin",
+      "occurrences": 2,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni006E",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 4,
+          "column": 23,
+          "location": "$.menu.settings"
+        },
+        {
+          "path": "locales/risk/broken.json",
+          "line": 3,
+          "column": 17,
+          "location": "$.warning"
+        }
+      ]
+    },
+    {
+      "character": "o",
+      "display": "o",
+      "codepoint": "U+006F",
+      "value": 111,
+      "name": "LATIN SMALL LETTER O",
+      "category": "Ll",
+      "script": "Latin",
+      "occurrences": 2,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni006F",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 6,
+          "column": 19,
+          "location": "$.welcome"
+        },
+        {
+          "path": "locales/clean/en.json",
+          "line": 6,
+          "column": 23,
+          "location": "$.welcome"
+        }
+      ]
+    },
+    {
+      "character": "r",
+      "display": "r",
+      "codepoint": "U+0072",
+      "value": 114,
+      "name": "LATIN SMALL LETTER R",
+      "category": "Ll",
+      "script": "Latin",
+      "occurrences": 3,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni0072",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 3,
+          "column": 17,
+          "location": "$.menu.play"
+        },
+        {
+          "path": "locales/clean/en.json",
+          "line": 6,
+          "column": 24,
+          "location": "$.welcome"
+        },
+        {
+          "path": "locales/risk/broken.json",
+          "line": 3,
+          "column": 20,
+          "location": "$.warning"
+        }
+      ]
+    },
+    {
+      "character": "s",
+      "display": "s",
+      "codepoint": "U+0073",
+      "value": 115,
+      "name": "LATIN SMALL LETTER S",
+      "category": "Ll",
+      "script": "Latin",
+      "occurrences": 1,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni0073",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 4,
+          "column": 25,
+          "location": "$.menu.settings"
+        }
+      ]
+    },
+    {
+      "character": "t",
+      "display": "t",
+      "codepoint": "U+0074",
+      "value": 116,
+      "name": "LATIN SMALL LETTER T",
+      "category": "Ll",
+      "script": "Latin",
+      "occurrences": 4,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni0074",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 3,
+          "column": 15,
+          "location": "$.menu.play"
+        },
+        {
+          "path": "locales/clean/en.json",
+          "line": 3,
+          "column": 18,
+          "location": "$.menu.play"
+        },
+        {
+          "path": "locales/clean/en.json",
+          "line": 4,
+          "column": 20,
+          "location": "$.menu.settings"
+        },
+        {
+          "path": "locales/clean/en.json",
+          "line": 4,
+          "column": 21,
+          "location": "$.menu.settings"
+        }
+      ]
+    },
+    {
+      "character": "w",
+      "display": "w",
+      "codepoint": "U+0077",
+      "value": 119,
+      "name": "LATIN SMALL LETTER W",
+      "category": "Ll",
+      "script": "Latin",
+      "occurrences": 1,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni0077",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 6,
+          "column": 22,
+          "location": "$.welcome"
+        }
+      ]
+    },
+    {
+      "character": "y",
+      "display": "y",
+      "codepoint": "U+0079",
+      "value": 121,
+      "name": "LATIN SMALL LETTER Y",
+      "category": "Ll",
+      "script": "Latin",
+      "occurrences": 1,
+      "status": "primary",
+      "fontIndex": 0,
+      "fontId": "font-1",
+      "fontLabel": "Primary Latin",
+      "glyphName": "uni0079",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 7,
+          "column": 18,
+          "location": "$.status"
+        }
+      ]
+    },
+    {
+      "character": "☠",
+      "display": "☠",
+      "codepoint": "U+2620",
+      "value": 9760,
+      "name": "SKULL AND CROSSBONES",
+      "category": "So",
+      "script": "Emoji & symbols",
+      "occurrences": 1,
+      "status": "blank",
+      "fontIndex": 2,
+      "fontId": "font-3",
+      "fontLabel": "Symbol fallback",
+      "glyphName": "uni2620",
+      "samples": [
+        {
+          "path": "locales/risk/broken.json",
+          "line": 3,
+          "column": 22,
+          "location": "$.warning"
+        }
+      ]
+    },
+    {
+      "character": "✓",
+      "display": "✓",
+      "codepoint": "U+2713",
+      "value": 10003,
+      "name": "CHECK MARK",
+      "category": "So",
+      "script": "Emoji & symbols",
+      "occurrences": 2,
+      "status": "fallback",
+      "fontIndex": 2,
+      "fontId": "font-3",
+      "fontLabel": "Symbol fallback",
+      "glyphName": "uni2713",
+      "samples": [
+        {
+          "path": "locales/clean/en.json",
+          "line": 7,
+          "column": 20,
+          "location": "$.status"
+        },
+        {
+          "path": "locales/clean/zh-CN.json",
+          "line": 7,
+          "column": 19,
+          "location": "$.status"
+        }
+      ]
+    },
+    {
+      "character": "世",
+      "display": "世",
+      "codepoint": "U+4E16",
+      "value": 19990,
+      "name": "CJK UNIFIED IDEOGRAPH-4E16",
+      "category": "Lo",
+      "script": "Han",
+      "occurrences": 1,
+      "status": "fallback",
+      "fontIndex": 1,
+      "fontId": "font-2",
+      "fontLabel": "CJK fallback",
+      "glyphName": "uni4E16",
+      "samples": [
+        {
+          "path": "locales/clean/zh-CN.json",
+          "line": 6,
+          "column": 18,
+          "location": "$.welcome"
+        }
+      ]
+    },
+    {
+      "character": "你",
+      "display": "你",
+      "codepoint": "U+4F60",
+      "value": 20320,
+      "name": "CJK UNIFIED IDEOGRAPH-4F60",
+      "category": "Lo",
+      "script": "Han",
+      "occurrences": 1,
+      "status": "fallback",
+      "fontIndex": 1,
+      "fontId": "font-2",
+      "fontLabel": "CJK fallback",
+      "glyphName": "uni4F60",
+      "samples": [
+        {
+          "path": "locales/clean/zh-CN.json",
+          "line": 6,
+          "column": 15,
+          "location": "$.welcome"
+        }
+      ]
+    },
+    {
+      "character": "准",
+      "display": "准",
+      "codepoint": "U+51C6",
+      "value": 20934,
+      "name": "CJK UNIFIED IDEOGRAPH-51C6",
+      "category": "Lo",
+      "script": "Han",
+      "occurrences": 1,
+      "status": "fallback",
+      "fontIndex": 1,
+      "fontId": "font-2",
+      "fontLabel": "CJK fallback",
+      "glyphName": "uni51C6",
+      "samples": [
+        {
+          "path": "locales/clean/zh-CN.json",
+          "line": 7,
+          "column": 14,
+          "location": "$.status"
+        }
+      ]
+    },
+    {
+      "character": "向",
+      "display": "向",
+      "codepoint": "U+5411",
+      "value": 21521,
+      "name": "CJK UNIFIED IDEOGRAPH-5411",
+      "category": "Lo",
+      "script": "Han",
+      "occurrences": 1,
+      "status": "fallback",
+      "fontIndex": 1,
+      "fontId": "font-2",
+      "fontLabel": "CJK fallback",
+      "glyphName": "uni5411",
+      "samples": [
+        {
+          "path": "locales/risk/broken.json",
+          "line": 2,
+          "column": 20,
+          "location": "$.achievement"
+        }
+      ]
+    },
+    {
+      "character": "备",
+      "display": "备",
+      "codepoint": "U+5907",
+      "value": 22791,
+      "name": "CJK UNIFIED IDEOGRAPH-5907",
+      "category": "Lo",
+      "script": "Han",
+      "occurrences": 1,
+      "status": "fallback",
+      "fontIndex": 1,
+      "fontId": "font-2",
+      "fontLabel": "CJK fallback",
+      "glyphName": "uni5907",
+      "samples": [
+        {
+          "path": "locales/clean/zh-CN.json",
+          "line": 7,
+          "column": 15,
+          "location": "$.status"
+        }
+      ]
+    },
+    {
+      "character": "好",
+      "display": "好",
+      "codepoint": "U+597D",
+      "value": 22909,
+      "name": "CJK UNIFIED IDEOGRAPH-597D",
+      "category": "Lo",
+      "script": "Han",
+      "occurrences": 1,
+      "status": "fallback",
+      "fontIndex": 1,
+      "fontId": "font-2",
+      "fontLabel": "CJK fallback",
+      "glyphName": "uni597D",
+      "samples": [
+        {
+          "path": "locales/clean/zh-CN.json",
+          "line": 6,
+          "column": 16,
+          "location": "$.welcome"
+        }
+      ]
+    },
+    {
+      "character": "始",
+      "display": "始",
+      "codepoint": "U+59CB",
+      "value": 22987,
+      "name": "CJK UNIFIED IDEOGRAPH-59CB",
+      "category": "Lo",
+      "script": "Han",
+      "occurrences": 1,
+      "status": "fallback",
+      "fontIndex": 1,
+      "fontId": "font-2",
+      "fontLabel": "CJK fallback",
+      "glyphName": "uni59CB",
+      "samples": [
+        {
+          "path": "locales/clean/zh-CN.json",
+          "line": 3,
+          "column": 15,
+          "location": "$.menu.play"
+        }
+      ]
+    },
+    {
+      "character": "完",
+      "display": "完",
+      "codepoint": "U+5B8C",
+      "value": 23436,
+      "name": "CJK UNIFIED IDEOGRAPH-5B8C",
+      "category": "Lo",
+      "script": "Han",
+      "occurrences": 1,
+      "status": "fallback",
+      "fontIndex": 1,
+      "fontId": "font-2",
+      "fontLabel": "CJK fallback",
+      "glyphName": "uni5B8C",
+      "samples": [
+        {
+          "path": "locales/clean/zh-CN.json",
+          "line": 7,
+          "column": 16,
+          "location": "$.status"
+        }
+      ]
+    },
+    {
+      "character": "开",
+      "display": "开",
+      "codepoint": "U+5F00",
+      "value": 24320,
+      "name": "CJK UNIFIED IDEOGRAPH-5F00",
+      "category": "Lo",
+      "script": "Han",
+      "occurrences": 1,
+      "status": "fallback",
+      "fontIndex": 1,
+      "fontId": "font-2",
+      "fontLabel": "CJK fallback",
+      "glyphName": "uni5F00",
+      "samples": [
+        {
+          "path": "locales/clean/zh-CN.json",
+          "line": 3,
+          "column": 14,
+          "location": "$.menu.play"
+        }
+      ]
+    },
+    {
+      "character": "成",
+      "display": "成",
+      "codepoint": "U+6210",
+      "value": 25104,
+      "name": "CJK UNIFIED IDEOGRAPH-6210",
+      "category": "Lo",
+      "script": "Han",
+      "occurrences": 1,
+      "status": "fallback",
+      "fontIndex": 1,
+      "fontId": "font-2",
+      "fontLabel": "CJK fallback",
+      "glyphName": "uni6210",
+      "samples": [
+        {
+          "path": "locales/clean/zh-CN.json",
+          "line": 7,
+          "column": 17,
+          "location": "$.status"
+        }
+      ]
+    },
+    {
+      "character": "未",
+      "display": "未",
+      "codepoint": "U+672A",
+      "value": 26410,
+      "name": "CJK UNIFIED IDEOGRAPH-672A",
+      "category": "Lo",
+      "script": "Han",
+      "occurrences": 1,
+      "status": "fallback",
+      "fontIndex": 1,
+      "fontId": "font-2",
+      "fontLabel": "CJK fallback",
+      "glyphName": "uni672A",
+      "samples": [
+        {
+          "path": "locales/risk/broken.json",
+          "line": 2,
+          "column": 21,
+          "location": "$.achievement"
+        }
+      ]
+    },
+    {
+      "character": "界",
+      "display": "界",
+      "codepoint": "U+754C",
+      "value": 30028,
+      "name": "CJK UNIFIED IDEOGRAPH-754C",
+      "category": "Lo",
+      "script": "Han",
+      "occurrences": 1,
+      "status": "fallback",
+      "fontIndex": 1,
+      "fontId": "font-2",
+      "fontLabel": "CJK fallback",
+      "glyphName": "uni754C",
+      "samples": [
+        {
+          "path": "locales/clean/zh-CN.json",
+          "line": 6,
+          "column": 19,
+          "location": "$.welcome"
+        }
+      ]
+    },
+    {
+      "character": "知",
+      "display": "知",
+      "codepoint": "U+77E5",
+      "value": 30693,
+      "name": "CJK UNIFIED IDEOGRAPH-77E5",
+      "category": "Lo",
+      "script": "Han",
+      "occurrences": 1,
+      "status": "fallback",
+      "fontIndex": 1,
+      "fontId": "font-2",
+      "fontLabel": "CJK fallback",
+      "glyphName": "uni77E5",
+      "samples": [
+        {
+          "path": "locales/risk/broken.json",
+          "line": 2,
+          "column": 22,
+          "location": "$.achievement"
+        }
+      ]
+    },
+    {
+      "character": "置",
+      "display": "置",
+      "codepoint": "U+7F6E",
+      "value": 32622,
+      "name": "CJK UNIFIED IDEOGRAPH-7F6E",
+      "category": "Lo",
+      "script": "Han",
+      "occurrences": 1,
+      "status": "fallback",
+      "fontIndex": 1,
+      "fontId": "font-2",
+      "fontLabel": "CJK fallback",
+      "glyphName": "uni7F6E",
+      "samples": [
+        {
+          "path": "locales/clean/zh-CN.json",
+          "line": 4,
+          "column": 19,
+          "location": "$.menu.settings"
+        }
+      ]
+    },
+    {
+      "character": "航",
+      "display": "航",
+      "codepoint": "U+822A",
+      "value": 33322,
+      "name": "CJK UNIFIED IDEOGRAPH-822A",
+      "category": "Lo",
+      "script": "Han",
+      "occurrences": 1,
+      "status": "fallback",
+      "fontIndex": 1,
+      "fontId": "font-2",
+      "fontLabel": "CJK fallback",
+      "glyphName": "uni822A",
+      "samples": [
+        {
+          "path": "locales/risk/broken.json",
+          "line": 2,
+          "column": 19,
+          "location": "$.achievement"
+        }
+      ]
+    },
+    {
+      "character": "设",
+      "display": "设",
+      "codepoint": "U+8BBE",
+      "value": 35774,
+      "name": "CJK UNIFIED IDEOGRAPH-8BBE",
+      "category": "Lo",
+      "script": "Han",
+      "occurrences": 1,
+      "status": "fallback",
+      "fontIndex": 1,
+      "fontId": "font-2",
+      "fontLabel": "CJK fallback",
+      "glyphName": "uni8BBE",
+      "samples": [
+        {
+          "path": "locales/clean/zh-CN.json",
+          "line": 4,
+          "column": 18,
+          "location": "$.menu.settings"
+        }
+      ]
+    },
+    {
+      "character": "！",
+      "display": "！",
+      "codepoint": "U+FF01",
+      "value": 65281,
+      "name": "FULLWIDTH EXCLAMATION MARK",
+      "category": "Po",
+      "script": "Punctuation",
+      "occurrences": 1,
+      "status": "fallback",
+      "fontIndex": 1,
+      "fontId": "font-2",
+      "fontLabel": "CJK fallback",
+      "glyphName": "uniFF01",
+      "samples": [
+        {
+          "path": "locales/clean/zh-CN.json",
+          "line": 6,
+          "column": 20,
+          "location": "$.welcome"
+        }
+      ]
+    },
+    {
+      "character": "，",
+      "display": "，",
+      "codepoint": "U+FF0C",
+      "value": 65292,
+      "name": "FULLWIDTH COMMA",
+      "category": "Po",
+      "script": "Punctuation",
+      "occurrences": 1,
+      "status": "fallback",
+      "fontIndex": 1,
+      "fontId": "font-2",
+      "fontLabel": "CJK fallback",
+      "glyphName": "uniFF0C",
+      "samples": [
+        {
+          "path": "locales/clean/zh-CN.json",
+          "line": 6,
+          "column": 17,
+          "location": "$.welcome"
+        }
+      ]
+    },
+    {
+      "character": "🧭",
+      "display": "🧭",
+      "codepoint": "U+1F9ED",
+      "value": 129517,
+      "name": "COMPASS",
+      "category": "So",
+      "script": "Emoji & symbols",
+      "occurrences": 1,
+      "status": "missing",
+      "fontIndex": null,
+      "fontId": null,
+      "fontLabel": null,
+      "glyphName": null,
+      "samples": [
+        {
+          "path": "locales/risk/broken.json",
+          "line": 2,
+          "column": 24,
+          "location": "$.achievement"
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "privacy": {
+    "sourceTextIncluded": false,
+    "absoluteRootIncluded": false,
+    "fontBytesIncluded": false
+  }
+}

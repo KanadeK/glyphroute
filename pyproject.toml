@@ -1,0 +1,109 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glyphroute"
+version = "0.1.0"
+description = "Trace every character in your real copy through an ordered font fallback chain."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "KanadeK" }]
+keywords = [
+  "fonts",
+  "localization",
+  "unicode",
+  "font-fallback",
+  "missing-glyphs",
+  "font-subsetting",
+  "sarif",
+  "accessibility",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: End Users/Desktop",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Multimedia :: Graphics",
+  "Topic :: Software Development :: Internationalization",
+  "Topic :: Software Development :: Localization",
+  "Typing :: Typed",
+]
+dependencies = ["fonttools>=4.53,<5"]
+
+[project.optional-dependencies]
+woff = ["brotli>=1.1"]
+yaml = ["PyYAML>=6.0"]
+dev = [
+  "build>=1.2",
+  "coverage[toml]>=7.6",
+  "mypy>=1.13",
+  "PyYAML>=6.0",
+  "ruff>=0.8",
+  "twine>=6.0",
+]
+
+[project.scripts]
+glyphroute = "glyphroute.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/KanadeK/glyphroute"
+Documentation = "https://kanadek.github.io/glyphroute/"
+Issues = "https://github.com/KanadeK/glyphroute/issues"
+Source = "https://github.com/KanadeK/glyphroute"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+glyphroute = ["py.typed"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "C4", "PTH", "RUF"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+files = ["src/glyphroute"]
+warn_unreachable = true
+show_error_codes = true
+
+[[tool.mypy.overrides]]
+module = ["fontTools", "fontTools.*"]
+ignore_missing_imports = true
+
+[tool.coverage.run]
+branch = true
+source = ["glyphroute"]
+
+[tool.coverage.report]
+fail_under = 88
+show_missing = true
+skip_covered = true
+exclude_lines = [
+  "pragma: no cover",
+  "if TYPE_CHECKING:",
+  "if __name__ == .__main__.:",
+]

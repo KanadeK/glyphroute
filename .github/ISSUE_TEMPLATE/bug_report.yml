@@ -1,0 +1,56 @@
+name: Bug report
+description: Report a reproducible parser, routing, reporting, or subsetting defect.
+title: "[Bug] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not upload proprietary localization files or restricted fonts. Create the smallest licensed or generated reproduction.
+  - type: input
+    id: version
+    attributes:
+      label: GlyphRoute version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Source extraction
+        - Font inspection
+        - Route or policy
+        - HTML / JSON / SARIF
+        - Subsetting
+        - GitHub Action
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal reproduction
+      description: Include exact commands, a minimal config, and generated or redistributable fixtures.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version, fontTools version, and installation method.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Data and license check
+      options:
+        - label: I removed private text and have permission to share every attached font.
+          required: true

@@ -1,0 +1,55 @@
+name: GlyphRoute
+description: Trace real product copy through an ordered font fallback chain.
+author: KanadeK
+branding:
+  icon: type
+  color: purple
+inputs:
+  config:
+    description: Path to glyphroute.toml, relative to the repository root.
+    required: false
+    default: glyphroute.toml
+  fail-on:
+    description: "Optional policy override: missing, missing-or-blank, or never."
+    required: false
+    default: ""
+  max-fallback-percent:
+    description: Optional occurrence-weighted fallback percentage override.
+    required: false
+    default: ""
+  sarif:
+    description: SARIF output path.
+    required: false
+    default: glyphroute.sarif
+  json:
+    description: JSON output path.
+    required: false
+    default: glyphroute.json
+  html:
+    description: HTML output path.
+    required: false
+    default: glyphroute.html
+runs:
+  using: composite
+  steps:
+    - name: Install GlyphRoute
+      shell: bash
+      run: python -m pip install --disable-pip-version-check "$GITHUB_ACTION_PATH"
+    - name: Scan font routes
+      shell: bash
+      env:
+        GLYPHROUTE_CONFIG: ${{ inputs.config }}
+        GLYPHROUTE_FAIL_ON: ${{ inputs.fail-on }}
+        GLYPHROUTE_MAX_FALLBACK: ${{ inputs.max-fallback-percent }}
+        GLYPHROUTE_SARIF: ${{ inputs.sarif }}
+        GLYPHROUTE_JSON: ${{ inputs.json }}
+        GLYPHROUTE_HTML: ${{ inputs.html }}
+      run: |
+        args=(scan --config "$GLYPHROUTE_CONFIG" --sarif "$GLYPHROUTE_SARIF" --json "$GLYPHROUTE_JSON" --html "$GLYPHROUTE_HTML")
+        if [[ -n "$GLYPHROUTE_FAIL_ON" ]]; then
+          args+=(--fail-on "$GLYPHROUTE_FAIL_ON")
+        fi
+        if [[ -n "$GLYPHROUTE_MAX_FALLBACK" ]]; then
+          args+=(--max-fallback-percent "$GLYPHROUTE_MAX_FALLBACK")
+        fi
+        glyphroute "${args[@]}"

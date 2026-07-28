@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Support and usage questions
+    url: https://github.com/KanadeK/glyphroute/discussions
+    about: Ask configuration and workflow questions without attaching private fonts or copy.
+  - name: Private security report
+    url: https://github.com/KanadeK/glyphroute/security/advisories/new
+    about: Report vulnerabilities privately.

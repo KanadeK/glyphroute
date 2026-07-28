@@ -1,0 +1,22 @@
+version = 1
+
+[scan]
+sources = ["locales/clean/*.json", "locales/risk/*.json"]
+normalization = "NFC"
+include_keys = false
+
+[policy]
+fail_on = "missing-or-blank"
+max_fallback_percent = 65
+
+[[fonts]]
+path = "fonts/RouteSans.ttf"
+label = "Primary Latin"
+
+[[fonts]]
+path = "fonts/RouteCJK.ttf"
+label = "CJK fallback"
+
+[[fonts]]
+path = "fonts/RouteSymbols.ttf"
+label = "Symbol fallback"

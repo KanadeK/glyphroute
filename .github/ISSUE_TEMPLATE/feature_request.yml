@@ -1,0 +1,34 @@
+name: Feature request
+description: Propose a source format, font engine adapter, policy, or report improvement.
+title: "[Feature] "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: Describe the blocked workflow rather than only the desired implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Representative input and expected evidence
+      description: Use generated or redistributable fixtures only.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Proposed scope and boundaries
+    validations:
+      required: true
+  - type: checkboxes
+    id: invariants
+    attributes:
+      label: Project invariants
+      options:
+        - label: The proposal can remain deterministic and local.
+          required: true
+        - label: The proposal can preserve the report privacy boundary.
+          required: true
