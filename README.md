@@ -213,4 +213,4 @@ If any step fails, follow the command-specific repair table in [docs/troubleshoo
 
 ## License
 
-GlyphRoute code and generated demo fonts are available under the [MIT License](LICENSE). User-supplied fonts retain their own licenses.
+GlyphRoute code and generated demo fonts are available under the [MITNC-1.0](LICENSE). User-supplied fonts retain their own licenses.

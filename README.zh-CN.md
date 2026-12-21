@@ -141,4 +141,4 @@ python scripts/check.py
 
 ## License
 
-GlyphRoute 代码与脚本生成的示例字体使用 [MIT License](LICENSE)；用户自己的字体继续受原许可证约束。
+GlyphRoute 代码与脚本生成的示例字体使用 [MITNC-1.0](LICENSE)；用户自己的字体继续受原许可证约束。
